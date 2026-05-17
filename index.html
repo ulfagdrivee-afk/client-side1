@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Peta Indonesia</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- container peta -->
+  <div id="map-container">
+
+  <div id="map-content">
+
+    <img src="indonesia.svg" id="map">
+
+    <svg id="lines"></svg>
+
+  </div>
+
+</div>
+
+<!-- popup tambah lokasi -->
+<div id="popup" class="hidden">
+
+  <div class="popup-box">
+
+    <div class="popup-header">
+
+      <h3>Add pinpoint</h3>
+
+      <button id="closePopup">
+        ×
+      </button>
+
+    </div>
+
+    <input
+      type="text"
+      id="locationName"
+      placeholder="Enter location name"
+    >
+
+    <button id="saveLocation">
+      Save
+    </button>
+
+  </div>
+
+</div>
+<!-- popup koneksi -->
+<div id="connectionPopup" class="hidden">
+
+  <div class="popup-box">
+
+    <div class="popup-header">
+
+      <h3>Tambah Koneksi</h3>
+
+      <button id="closeConnectionPopup">
+        ×
+      </button>
+
+    </div>
+
+    <input
+      type="number"
+      id="distanceInput"
+      placeholder="Jarak KM"
+    >
+
+    <select id="transportInput">
+
+      <option value="train">
+        Kereta
+      </option>
+
+      <option value="bus">
+        Bus
+      </option>
+
+      <option value="plane">
+        Pesawat
+      </option>
+
+    </select>
+
+    <button id="saveConnection">
+      Simpan Koneksi
+    </button>
+
+  </div>
+
+</div>
+  <!-- javascript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
